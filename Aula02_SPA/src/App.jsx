@@ -1,4 +1,5 @@
 function App(){
+  const {pagina, setPagina}
   return(
     <div className="container">
       <h1>Meu Site SPA</h1>
